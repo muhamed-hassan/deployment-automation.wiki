@@ -2,7 +2,7 @@
 
 - Preparing the deployable package inside `CI-CD_Machine`: 
   - Run this command `./mvnw clean package` from the root directory of the project, 
-  - Then copy `target/app.jar` via ssh to the target machine where `app` represents the `appName` not a constant name inside `pom.xml file`
+  - Then copy `target/app.jar` via [ssh](https://en.wikipedia.org/wiki/Secure_Shell) to the target machine where `app` represents the `appName` not a constant name inside `pom.xml file`
 
 - Bootup the app inside `Target-Machine`: 
   - Go to the directory that contains `<appName>.jar`
