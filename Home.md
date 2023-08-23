@@ -7,3 +7,14 @@ Periodical deployment is done manually via the ci/cd tool using a one-shot-butto
 **By design:** Works ONLY in testing-environment.
 
 **Replication** from testing-environment to production-environment occurs manually using the latest version of verified source code.
+
+***
+
+### Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into `Jenkinsfile`:
+
+1. Clone the [git repository](add link to it)
+2. Build the source-code to generate a deployable package AKA the [binary executable code](add link to it)
+3. Move the deployable package to the target deployment machine
+4. Run/Execute the deployment package 📦
+
+Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
