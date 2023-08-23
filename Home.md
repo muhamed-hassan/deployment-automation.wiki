@@ -2,7 +2,7 @@
 
 ***
 
-Periodical deployment is done manually via the ci/cd tool using a one-shot-button at the end of each sprint to save a ton of commands that should be executed during the development phase.
+Periodical deployment is done manually via the [ci/cd](https://en.wikipedia.org/wiki/CI/CD) tool using a one-shot-button at the end of each sprint to save a ton of commands that should be executed during the development phase.
 
 ***
 
