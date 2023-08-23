@@ -10,7 +10,7 @@ Periodical deployment is done manually via the [ci/cd](https://en.wikipedia.org/
 
 **By design:** Works ONLY in testing-environment.
 
-**Replication** from testing-environment to production-environment occurs manually using the latest version of verified source code.
+**Replication** `FROM` testing-environment `TO` production-environment occurs manually using the latest version of verified source code.
 
 ***
 
