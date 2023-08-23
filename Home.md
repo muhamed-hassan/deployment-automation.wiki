@@ -18,3 +18,7 @@ Periodical deployment is done manually via the ci/cd tool using a one-shot-butto
 4. Run/Execute the deployment package 📦
 
 Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
+
+***
+
+Entry URL of Jenkins which is installed inside the `CI/CD Server` shall be shared later with **Senior DevOps Engineers** to start their job properly.
