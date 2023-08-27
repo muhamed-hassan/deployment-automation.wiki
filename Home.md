@@ -16,7 +16,7 @@ Periodical deployment is done manually via the [ci/cd](https://en.wikipedia.org/
 
 ### Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into `Jenkinsfile`:
 
-1. Clone the git repository
+1. [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the git repository
 2. Build the source-code to generate a deployable package AKA the [binary executable code](https://en.wikipedia.org/wiki/Executable)
 3. Move the deployable package to the target deployment machine
 4. Run/Execute the deployment package 📦
