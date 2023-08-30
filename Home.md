@@ -38,3 +38,9 @@ Share the entry [URL](https://en.wikipedia.org/wiki/URL) of the `CI/CD Server` c
 ***
 
 Nice to have a look at [`official documentation`](https://www.jenkins.io/doc/) upon need.
+
+***
+
+### References:
+* [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+* [Software Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
