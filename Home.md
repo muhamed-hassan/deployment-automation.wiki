@@ -26,5 +26,15 @@ Periodical deployment is done manually via the [ci/cd](https://en.wikipedia.org/
 Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
 
 ***
+***
 
-Entry [URL](https://en.wikipedia.org/wiki/URL) of Jenkins which is installed inside the `CI/CD Server` shall be shared later with **Senior DevOps Engineers** to start their job properly AKA the [URL](https://en.wikipedia.org/wiki/URL) of the `CI-CD_Machine` which get Jenkins installed to such kind of work.
+Share the entry [URL](https://en.wikipedia.org/wiki/URL) of the `CI/CD Server` combined with [Jenkins tool](https://www.jenkins.io/doc/book/installing/linux/) entrance later with **Senior DevOps Engineers** to start their job properly as a **Senior System Admin [Linux Based]**. 
+
+### Example:
+
+`http://192.168.1.75:8080`
+
+***
+***
+
+Nice to have a look at [`official documentation`](https://www.jenkins.io/doc/) upon need.
