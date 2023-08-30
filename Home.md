@@ -16,10 +16,12 @@ Periodical deployment is done manually via the [ci/cd](https://en.wikipedia.org/
 
 ### Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into `Jenkinsfile`:
 
-1. [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the git repository
-2. Build the source-code to generate a deployable package AKA the [binary executable code](https://en.wikipedia.org/wiki/Executable)
-3. Move the deployable package to the target deployment machine
-4. Run/Execute the deployment package 📦
+1. **`Prepare:`** [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the git repository of the component under deployment inside the `CI-CD_Machine`
+2. **`Build:`** Build the source-code to generate a deployable package AKA the [binary executable code](https://en.wikipedia.org/wiki/Executable) inside the `CI-CD_Machine`
+3. **`Cleanup:`** Kill the old version of the app in the `Target-Deployment-Machine`, then remove it from the disk
+4. **`Prepare:`** Move the built deployable package to the `Target-Deployment-Machine`
+5. **`Execute:`** Run/Execute the deployment package 📦 in the `Target-Deployment-Machine`
+6. **`Cleanup:`** Remove the cloned git repository from the `CI-CD_Machine`
 
 Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
 
