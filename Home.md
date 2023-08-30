@@ -27,4 +27,4 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 
 ***
 
-Entry URL of Jenkins which is installed inside the `CI/CD Server` shall be shared later with **Senior DevOps Engineers** to start their job properly.
+Entry [URL](https://en.wikipedia.org/wiki/URL) of Jenkins which is installed inside the `CI/CD Server` shall be shared later with **Senior DevOps Engineers** to start their job properly AKA the [URL](https://en.wikipedia.org/wiki/URL) of the `CI-CD_Machine` which get Jenkins installed to such kind of work.
