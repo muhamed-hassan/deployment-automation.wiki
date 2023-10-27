@@ -4,6 +4,8 @@
 
 Periodical deployment is done manually via the [ci/cd](https://en.wikipedia.org/wiki/CI/CD) tool using a one-shot-button at the end of each sprint to save a ton of commands that should be executed during the development phase.
 
+Install [`maven`](https://en.wikipedia.org/wiki/Apache_Maven) and [`nodejs`](https://en.wikipedia.org/wiki/Node.js) locally to get the most out from their **local-repository-storage** feature upon build because it acts as a cache that stores the downloaded dependencies (external libraries) on the first time on the disk, then it starts copying them from the disk directly instead of re-downloading them again on subsequent builds.
+
 ***
 
 **Outcome of moving to [automated deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Automated-Deployment):** [Code freeze](https://github.com/muhamed-hassan/safe_planet/wiki/Mandatory-Code-freeze-stage-upon-manual-deployment) period is decreased from `1 WEEK` to `1 DAY`.
