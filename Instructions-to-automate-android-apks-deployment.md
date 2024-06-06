@@ -12,3 +12,4 @@ Before deploying during the testing-phase, you have to **`STOP`** the testing pr
 * **`INSTALL:`** Install this **apk** over those N connected physical mobile devices
 * **`CLEANUP:`** Remove the cloned git repository from the `CI-CD_Machine`
 
+![1_3gYyhbX-1AI8krb3HmnhGA](https://github.com/muhamed-hassan/ci-cd-template/assets/17825804/d78a1e3e-5d59-4528-ae7f-692d35800592)
