@@ -30,11 +30,15 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 ***
 ***
 
-Share the entry [URL](https://en.wikipedia.org/wiki/URL) of the `CI/CD Server` combined with [Jenkins tool](https://www.jenkins.io/doc/book/installing/linux/) entrance later with **Senior DevOps Engineers** to start their job properly as a **Senior System Admin [Linux Based]**. 
+## Preparing Jenkins in `testing-env`:
+
+* Install [Jenkins tool](https://www.jenkins.io/doc/book/installing/linux/) inside the `CI/CD Server` as a **Senior System Admin [Linux Based]**.
+
+* Share the [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) of the `CI/CD Server` with **(Junior | Senior) DevOps Engineers** to start their job properly later. 
 
 ### Example:
 
-`http://192.168.1.75:8080`
+`ci-cd.testing-environment.org`
 
 ***
 ***
