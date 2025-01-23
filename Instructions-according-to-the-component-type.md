@@ -1,3 +1,5 @@
+![dhzlf0l-b4017fc6-ee2c-4da3-827f-be16006895bd](https://github.com/user-attachments/assets/380e1bd6-2947-43c3-a4ab-d89cf78d0bf8)
+
 ### Java components:
 
 - Preparing the deployable package inside `CI-CD_Machine`: 
