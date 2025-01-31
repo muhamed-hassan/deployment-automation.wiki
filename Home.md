@@ -50,3 +50,8 @@ Nice to have a look at [`official documentation`](https://www.jenkins.io/doc/) u
 ### References:
 * [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
 * [Software Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
+
+***
+
+![Zi-thd3JpQ5PTPrZ_Kubernetes-for-DevOps-DevOps](https://github.com/user-attachments/assets/f3a956ff-79ae-4383-82c9-a72197dd4535)
+
