@@ -43,7 +43,9 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 ***
 ***
 
-Nice to have a look at [`official documentation`](https://www.jenkins.io/doc/) upon need.
+# Nice to have a look at [`official documentation`](https://www.jenkins.io/doc/) upon need.
+
+![Slide1-11](https://github.com/user-attachments/assets/fa445a7e-d6e6-4a88-9974-54ec5624d75c)
 
 ***
 
