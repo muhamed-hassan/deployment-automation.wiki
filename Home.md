@@ -45,8 +45,6 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 
 # Nice to have a look at [`official documentation`](https://www.jenkins.io/doc/) upon need.
 
-![Slide1-11](https://github.com/user-attachments/assets/0aa03c81-cc79-4088-a057-772ebe44caca)
-
 ***
 
 ### References:
