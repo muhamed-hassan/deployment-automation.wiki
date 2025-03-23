@@ -1,4 +1,10 @@
+# CI-CD tool:
+
 ![Slide1-11](https://github.com/user-attachments/assets/0aa03c81-cc79-4088-a057-772ebe44caca)
+
+***
+
+# Working with containerization:
 
 ![dockercheatsheet8](https://github.com/user-attachments/assets/9262f0e7-630a-470c-9183-5d032cf2716e)
 
