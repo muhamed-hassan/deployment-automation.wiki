@@ -18,7 +18,7 @@ Install [`maven`](https://en.wikipedia.org/wiki/Apache_Maven) and [`nodejs`](htt
 
 ***
 
-### Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into `Jenkinsfile`:
+### Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/):
 
 1. **`Prepare:`** [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the git repository of the component under deployment inside the `CI-CD_Machine`
 2. **`Build:`** Build the source-code to generate a deployable package AKA the [binary executable code](https://en.wikipedia.org/wiki/Executable) inside the `CI-CD_Machine`
