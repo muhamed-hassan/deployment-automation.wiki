@@ -12,7 +12,7 @@
   - `MAVEN_HOME="/opt/<MAVEN_DIRECTORY>"`
   - `source /etc/environment`
 
-* Add its `bin` directory into the system-path ($PATH), so it can be invoked using the terminal.
+* Add its `bin` directory into the system-path **($PATH)**, so it can be invoked using the terminal.
   - `sudo nano /etc/profile`
   - `export PATH=$PATH:$MAVEN_HOME/bin`
   - `source /etc/profile`
