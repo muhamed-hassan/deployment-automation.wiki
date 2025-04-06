@@ -43,7 +43,7 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 * Share the [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) of the `CI/CD Server` with **(Junior | Senior) DevOps Engineers** to start their job properly later. 
   - Example: `ci-cd.testing-environment.org`
 
-* Install maven.
+* [Install maven](https://github.com/muhamed-hassan/ci-cd-template/wiki/Maven-installation).
 
 * Install nodejs.
 
