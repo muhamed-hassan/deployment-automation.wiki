@@ -36,15 +36,16 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 ***
 ***
 
-## Preparing Jenkins in `testing-env`:
+# Preparing the `CI/CD Server` of `testing-env`:
 
-* Install [Jenkins tool](https://www.jenkins.io/doc/book/installing/linux/) inside the `CI/CD Server` as a **Senior System Admin [Linux Based]**.
+* Install [Jenkins tool](https://www.jenkins.io/doc/book/installing/linux/) as a **Senior System Admin [Linux Based]**.
 
 * Share the [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) of the `CI/CD Server` with **(Junior | Senior) DevOps Engineers** to start their job properly later. 
+  - Example: `ci-cd.testing-environment.org`
 
-### Example:
+* Install maven.
 
-`ci-cd.testing-environment.org`
+* Install nodejs.
 
 ***
 ***
