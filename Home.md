@@ -18,7 +18,7 @@ Install [`maven`](https://en.wikipedia.org/wiki/Apache_Maven) and [`nodejs`](htt
 
 ***
 
-### Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/):
+# Planned logic per git repository as [web | backend] component(s) AKA the steps that shall be translated into [`Jenkinsfile`](https://www.jenkins.io/doc/book/pipeline/jenkinsfile/):
 
 1. **`Prepare:`** [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the git repository of the component under deployment inside the `CI-CD_Machine`
 2. **`Build:`** Build the source-code to generate a deployable package AKA the [binary executable code](https://en.wikipedia.org/wiki/Executable) inside the `CI-CD_Machine`
@@ -28,6 +28,10 @@ Install [`maven`](https://en.wikipedia.org/wiki/Apache_Maven) and [`nodejs`](htt
 6. **`Cleanup:`** Remove the cloned git repository from the `CI-CD_Machine`
 
 Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
+
+[Instructions of working with [web | backend] component(s)](https://github.com/muhamed-hassan/ci-cd-template/wiki/Instructions-according-to-the-component-type)
+
+# [Instructions to automate android apks deployment](https://github.com/muhamed-hassan/ci-cd-template/wiki/Instructions-to-automate-android-apks-deployment)
 
 ***
 ***
