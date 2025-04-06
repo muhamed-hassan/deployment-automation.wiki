@@ -54,7 +54,10 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 
 ***
 
-### References:
+# References:
+
 * [System Administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
+
 * [Software Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 
+* [Useful cheat sheet](https://github.com/muhamed-hassan/ci-cd-template/wiki/Useful-cheat-sheet)
