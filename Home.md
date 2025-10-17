@@ -61,3 +61,7 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 * [Software Deployment](https://github.com/muhamed-hassan/safe_planet/wiki/Software-Deployment)
 
 * [Useful cheat sheet](https://github.com/muhamed-hassan/ci-cd-template/wiki/Useful-cheat-sheet)
+
+***
+
+![54a6c121fb8f69789c4a01d6e39e4fa8](https://github.com/user-attachments/assets/b09ba146-4cf4-4018-8432-29a9dec3956f)
