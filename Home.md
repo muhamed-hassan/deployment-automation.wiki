@@ -1,4 +1,4 @@
-# Build server:
+# Automated build server:
 
 ![CI CD Pipeline in Testing Environment](https://github.com/muhamed-hassan/ci-cd-template/assets/17825804/43048bcf-0a1e-418e-a638-79c2aa99b204)
 
