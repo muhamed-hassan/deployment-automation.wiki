@@ -1,4 +1,4 @@
-# CI-CD tool:
+# DEPLOYMENT-AUTOMATION tool:
 
 ![Slide1-11](https://github.com/user-attachments/assets/0aa03c81-cc79-4088-a057-772ebe44caca)
 
