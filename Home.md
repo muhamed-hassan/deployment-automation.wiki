@@ -29,9 +29,9 @@ Install [`maven`](https://en.wikipedia.org/wiki/Apache_Maven) and [`nodejs`](htt
 
 Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
 
-[Instructions of working with [web | backend] component(s)](https://github.com/muhamed-hassan/ci-cd-template/wiki/Instructions-according-to-the-component-type)
+[Instructions of working with [web | backend] component(s)](https://github.com/muhamed-hassan/deployment-automation/wiki/Instructions-according-to-the-component-type)
 
-# [Instructions to automate android apks deployment](https://github.com/muhamed-hassan/ci-cd-template/wiki/Instructions-to-automate-android-apks-deployment)
+# [Instructions to automate android apks deployment](https://github.com/muhamed-hassan/deployment-automation/wiki/Instructions-to-automate-android-apks-deployment)
 
 ***
 ***
@@ -43,7 +43,7 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 * Share the [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) of the `DEPLOYMENT-AUTOMATION Server` with **(Junior | Senior) System Admin [Linux Based]** to start their job properly later. 
   - Example: `deployment-automation.org`
 
-* [Install maven](https://github.com/muhamed-hassan/ci-cd-template/wiki/Maven-installation).
+* [Install maven](https://github.com/muhamed-hassan/deployment-automation/wiki/Maven-installation).
 
 * Install nodejs.
 
@@ -58,7 +58,7 @@ Those steps shall be written according to the use case under hand inside `Jenkin
 
 * [System administration](https://github.com/muhamed-hassan/safe_planet/wiki/System-Administration)
 
-* [Useful cheat sheet](https://github.com/muhamed-hassan/ci-cd-template/wiki/Useful-cheat-sheet)
+* [Useful cheat sheet](https://github.com/muhamed-hassan/deployment-automation/wiki/Useful-cheat-sheet)
 
 ***
 
