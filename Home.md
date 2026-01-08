@@ -23,15 +23,11 @@ Install [`maven`](https://en.wikipedia.org/wiki/Apache_Maven) and [`nodejs`](htt
 1. **`Prepare:`** [Clone](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) the git repository of the component under deployment inside the `DEPLOYMENT-AUTOMATION_Machine`
 2. **`Build:`** Build the source-code to generate a deployable package AKA the [binary executable code](https://en.wikipedia.org/wiki/Executable) inside the `DEPLOYMENT-AUTOMATION_Machine`
 3. **`Cleanup:`** Kill the old version of the app in the `Target-Deployment-Machine`, then remove it from the disk
-4. **`Prepare:`** Move the built deployable package to the `Target-Deployment-Machine`
+4. **`Prepare:`** Move the built deployable package 📦 to the `Target-Deployment-Machine`
 5. **`Execute:`** Run/Execute the deployment package 📦 in the `Target-Deployment-Machine`
 6. **`Cleanup:`** Remove the cloned git repository from the `DEPLOYMENT-AUTOMATION_Machine`
 
 Those steps shall be written according to the use case under hand inside `Jenkinsfile` properly.
-
-[Instructions of working with [web | backend] component(s)](https://github.com/muhamed-hassan/deployment-automation/wiki/Instructions-according-to-the-component-type)
-
-# [Instructions to automate android apks deployment](https://github.com/muhamed-hassan/deployment-automation/wiki/Instructions-to-automate-android-apks-deployment)
 
 ***
 ***
